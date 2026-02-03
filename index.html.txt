@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpaceUp</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🚀 SpaceUp Mini App</h1>
+<div id="menu">
+    <button onclick="sendAction('free_case')">🎁 Фри кейс</button>
+    <button onclick="openRocket()">🚀 Ракетка</button>
+    <button onclick="openCraft()">⚒️ Крафт</button>
+    <button onclick="sendAction('profile')">👤 Профиль</button>
+</div>
+<div id="content"></div>
+<script src="app.js"></script>
+</body>
+</html>
